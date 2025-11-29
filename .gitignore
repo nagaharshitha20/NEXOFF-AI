@@ -1,0 +1,70 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+ENV/
+
+# Virtual environments
+*.swp
+*.swo
+
+# ------------------------
+# Node.js
+# ------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# ------------------------
+# Vosk Speech Model
+# ------------------------
+vosk-model-*/
+*.model
+*.onnx
+*.bin
+
+# ------------------------
+# Browser / System Files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Cache / Temp
+# ------------------------
+cache/
+tmp/
+*.tmp
+
+# ------------------------
+# VS Code
+# ------------------------
+.vscode/
+
+# ------------------------
+# Your Project Specific Folders
+# ------------------------
+3Drunnerexe/
+assets/
+knowledge/
+templates/
+
+# Logs
+*.log
+
+# Database files
+*.db
+chat_history.json
+users.json
+sentence_chunks.jsonl
+
+# Compiled / Build Files
+dist/
+build/
